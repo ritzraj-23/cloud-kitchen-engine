@@ -1,0 +1,22 @@
+#spring:
+#  application:
+#    name: CloudKitchenEngine
+#
+#  data:
+#    mongodb:
+#      uri: mongodb://ritz-raj:Ritz2323@ac-quplycs-shard-00-00.9pevt7r.mongodb.net:27017,ac-quplycs-shard-00-01.9pevt7r.mongodb.net:27017,ac-quplycs-shard-00-02.9pevt7r.mongodb.net:27017/cloudkitchen?ssl=true&replicaSet=atlas-twnzli-shard-0&authSource=admin&retryWrites=true&w=majority
+#
+#app:
+#  jwt:
+#    secret: mysupersecretkeymysupersecretkey12345
+#    expiration-ms: 86400000
+
+spring:
+  data:
+    mongodb:
+      uri: ${MONGO_URI}
+
+app:
+  jwt:
+    secret: ${JWT_SECRET}
+    expiration-ms: 86400000
